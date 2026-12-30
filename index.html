@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JokenPô</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="icon" href="https://play-lh.googleusercontent.com/ZqonQdfBVlGcZJGoT-0z2uB7fm51ICvNeDHs7Cttxf_XnANbz8n1xplFKvLGroluTT7sTtIVFX99y2IDXhOR=w240-h480-rw">
+</head>
+<body>
+    <div class="container">
+        <h1>JokenPô</h1>
+
+        <div class="buttons">
+            <button id="rock" onclick="playHuman('rock')">&#x1FAA8</button>
+            <button id="paper" onclick="playHuman('paper')">&#x1F4C4</button>
+            <button id="scissors" onclick="playHuman('scissors')">&#x2702</button>
+        </div>
+
+        <p class="result"></p>
+
+        <p class="your-score">Sua Pontuação: <span id="your-score">0</span></p>
+        <p class="machine-score">Pontuação da IA: <span id="machine-score">0</span></p>
+    </div>
+</body>
+<script src="./scripts.js"></script>
+</html>
